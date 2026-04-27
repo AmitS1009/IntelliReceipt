@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+outputs/json/
+outputs/summary.json
+outputs/report.html
+*.egg-info/
+.env
+
+# Raw data
+AI-OCR dataset/
